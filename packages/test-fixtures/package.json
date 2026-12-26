@@ -1,0 +1,16 @@
+{
+  "name": "@lexion/test-fixtures",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Original synthetic webpage fixtures, language benchmark data and Laboratory exercises.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./exercises": "./src/exercises.ts",
+    "./documents": "./src/documents.ts",
+    "./language": "./src/language.ts"
+  },
+  "dependencies": {
+    "@lexion/contracts": "1.0.0-rc.3"
+  }
+}

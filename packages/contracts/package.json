@@ -1,0 +1,13 @@
+{
+  "name": "@lexion/contracts",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Versioned runtime schemas, message contracts and shared domain types for LEXION.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  }
+}

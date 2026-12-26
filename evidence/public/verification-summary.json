@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-26T13:43:43.346Z",
+  "candidate": "LEXION 1.0.0-rc.3 public repository candidate",
+  "status": "release candidate; not published",
+  "verification": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "format": "passed",
+    "vitest": {
+      "files": 22,
+      "tests": 214,
+      "passed": 214
+    },
+    "playwrightChromium": {
+      "tests": 21,
+      "passed": 21
+    },
+    "securityCampaign": {
+      "checks": 7,
+      "passed": 7
+    },
+    "mutationCampaign": {
+      "mutants": 6,
+      "killed": 6
+    }
+  },
+  "browserSupport": "Chromium-based browsers 116+ are the intended unpacked target; native toolbar/side-panel acceptance remains manual.",
+  "limitations": [
+    "LEX-D002 independent corpus open",
+    "LEX-D003 native browser acceptance open",
+    "LEX-D004 manual accessibility acceptance open",
+    "real Ollama generation and microphone hardware not exercised"
+  ],
+  "privacy": "Deterministic mode is offline by default. Ollama is explicit loopback-only; speech recognition is opt-in. Page input and recordings are bounded and not persisted by LEXION.",
+  "sanitation": "No raw machine logs, personal filesystem paths, credentials, dependency caches, recordings or private preservation archives are included."
+}

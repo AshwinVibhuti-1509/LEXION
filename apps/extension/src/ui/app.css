@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+@import '@lexion/design-system/styles.css';
+
+@source '../../../../packages/design-system/src';
+@source '../';
+
+@layer base {
+  #root {
+    min-height: 100%;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@lexion/design-system",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "LEXION Peach & Rose Edition design tokens, themes and accessible React primitives.",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/manrope": "5.3.2",
+    "lucide-react": "1.94.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

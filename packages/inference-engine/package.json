@@ -1,0 +1,14 @@
+{
+  "name": "@lexion/inference-engine",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Optional local-only AI assistance provider abstraction with privacy filtering and strict structured-output validation.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lexion/contracts": "1.0.0-rc.3",
+    "zod": "4.6.7"
+  }
+}

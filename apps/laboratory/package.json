@@ -1,0 +1,33 @@
+{
+  "name": "@lexion/laboratory",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "LEXION Laboratory: independently owned educational practice and controlled automation sandbox.",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort"
+  },
+  "dependencies": {
+    "@lexion/automation-engine": "1.0.0-rc.3",
+    "@lexion/contracts": "1.0.0-rc.3",
+    "@lexion/design-system": "1.0.0-rc.3",
+    "@lexion/language-engine": "1.0.0-rc.3",
+    "@lexion/learning-analytics": "1.0.0-rc.3",
+    "@lexion/speech-engine": "1.0.0-rc.3",
+    "@lexion/test-fixtures": "1.0.0-rc.3",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/chrome": "0.3.10",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "tailwindcss": "4.3.5",
+    "vite": "8.4.5"
+  }
+}

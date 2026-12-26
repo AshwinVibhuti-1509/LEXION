@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "corpusId": "",
+  "title": "",
+  "provenance": "",
+  "license": "",
+  "annotator": "",
+  "createdAt": "",
+  "annotationFrozenAt": "",
+  "independenceAttestation": {
+    "writtenWithoutEngineOutput": false,
+    "notDerivedFromSyntheticFixtures": false
+  },
+  "samplingNotes": "",
+  "items": []
+}

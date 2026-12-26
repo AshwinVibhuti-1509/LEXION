@@ -1,0 +1,13 @@
+{
+  "name": "@lexion/language-engine",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic English grammar, vocabulary and reading assistance engine.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lexion/contracts": "1.0.0-rc.3"
+  }
+}

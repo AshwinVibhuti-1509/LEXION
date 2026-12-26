@@ -1,0 +1,188 @@
+{
+  "catalogVersion": 1,
+  "engine": "@lexion/language-engine",
+  "engineVersion": "0.7.0",
+  "ruleCount": 36,
+  "rules": [
+    {
+      "id": "capitalization.sentence-start",
+      "category": "capitalization",
+      "title": "Sentence begins with a lowercase word"
+    },
+    {
+      "id": "capitalization.pronoun-i",
+      "category": "capitalization",
+      "title": "The pronoun I should be capitalised"
+    },
+    {
+      "id": "punctuation.space-before",
+      "category": "punctuation",
+      "title": "Space before punctuation"
+    },
+    {
+      "id": "punctuation.comma-spacing",
+      "category": "punctuation",
+      "title": "Missing space after comma"
+    },
+    {
+      "id": "punctuation.repeated-comma",
+      "category": "punctuation",
+      "title": "Repeated comma"
+    },
+    {
+      "id": "punctuation.unbalanced-parentheses",
+      "category": "punctuation",
+      "title": "Unbalanced parentheses"
+    },
+    {
+      "id": "punctuation.missing-terminal",
+      "category": "punctuation",
+      "title": "Missing terminal punctuation"
+    },
+    {
+      "id": "spelling.missing-apostrophe",
+      "category": "spelling",
+      "title": "Missing apostrophe in a common contraction"
+    },
+    {
+      "id": "spelling.common-misspelling",
+      "category": "spelling",
+      "title": "Common misspelling from the curated list"
+    },
+    {
+      "id": "grammar.repeated-word",
+      "category": "grammar",
+      "title": "Accidental repeated word"
+    },
+    {
+      "id": "grammar.article-a-an",
+      "category": "grammar",
+      "title": "Article a/an disagreement"
+    },
+    {
+      "id": "grammar.between-you-and-i",
+      "category": "grammar",
+      "title": "between you and I"
+    },
+    {
+      "id": "grammar.subject-verb.pronoun-base",
+      "category": "grammar",
+      "title": "Third-person singular pronoun with base verb"
+    },
+    {
+      "id": "grammar.subject-verb.pronoun-third-person",
+      "category": "grammar",
+      "title": "Other pronoun with third-person singular verb"
+    },
+    {
+      "id": "grammar.subject-verb.indefinite-pronoun",
+      "category": "grammar",
+      "title": "Indefinite pronoun agreement"
+    },
+    {
+      "id": "grammar.subject-verb.there-is-plural",
+      "category": "grammar",
+      "title": "There is/was with plural noun"
+    },
+    {
+      "id": "grammar.modal-base-form",
+      "category": "grammar",
+      "title": "Modal followed by inflected verb"
+    },
+    {
+      "id": "grammar.do-support-base-form",
+      "category": "grammar",
+      "title": "do/does/did support followed by inflected verb"
+    },
+    {
+      "id": "grammar.perfect-participle",
+      "category": "grammar",
+      "title": "Incorrect participle after have/has/had"
+    },
+    {
+      "id": "grammar.tense.present-perfect-finished-time",
+      "category": "grammar",
+      "title": "Present perfect with finished-time expression"
+    },
+    {
+      "id": "word-choice.modal-of",
+      "category": "word-choice",
+      "title": "should/could/would of"
+    },
+    {
+      "id": "word-choice.their-there",
+      "category": "word-choice",
+      "title": "their used for there"
+    },
+    {
+      "id": "word-choice.there-their",
+      "category": "word-choice",
+      "title": "there used for their"
+    },
+    {
+      "id": "word-choice.theyre-their",
+      "category": "word-choice",
+      "title": "they're used for their"
+    },
+    {
+      "id": "word-choice.your-youre",
+      "category": "word-choice",
+      "title": "your used for you're"
+    },
+    {
+      "id": "word-choice.your-youre-phrase",
+      "category": "word-choice",
+      "title": "Phrase-level your/you're confusion"
+    },
+    {
+      "id": "word-choice.youre-your",
+      "category": "word-choice",
+      "title": "you're used for your"
+    },
+    {
+      "id": "word-choice.its-its",
+      "category": "word-choice",
+      "title": "it's used for its"
+    },
+    {
+      "id": "word-choice.its-its-phrase",
+      "category": "word-choice",
+      "title": "Phrase-level it's/its confusion"
+    },
+    {
+      "id": "word-choice.its-its-possessive",
+      "category": "word-choice",
+      "title": "its used for it's"
+    },
+    {
+      "id": "word-choice.too-to",
+      "category": "word-choice",
+      "title": "too used for to"
+    },
+    {
+      "id": "word-choice.to-too-much",
+      "category": "word-choice",
+      "title": "to used for too"
+    },
+    {
+      "id": "word-choice.then-than",
+      "category": "word-choice",
+      "title": "then used for than"
+    },
+    {
+      "id": "word-choice.lose-loose",
+      "category": "word-choice",
+      "title": "lose/loose confusion"
+    },
+    {
+      "id": "word-choice.double-comparative",
+      "category": "word-choice",
+      "title": "Double comparative"
+    },
+    {
+      "id": "structure.long-sentence",
+      "category": "structure",
+      "title": "Sentence longer than 40 words"
+    }
+  ]
+}

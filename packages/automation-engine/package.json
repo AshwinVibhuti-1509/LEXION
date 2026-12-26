@@ -1,0 +1,13 @@
+{
+  "name": "@lexion/automation-engine",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Origin-allowlisted, user-initiated, bounded automation engine for the LEXION Laboratory sandbox.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lexion/contracts": "1.0.0-rc.3"
+  }
+}

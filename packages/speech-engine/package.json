@@ -1,0 +1,13 @@
+{
+  "name": "@lexion/speech-engine",
+  "version": "1.0.0-rc.3",
+  "private": true,
+  "type": "module",
+  "description": "Opt-in browser speech practice controls: read-aloud listening, explicit microphone recording with immediate cleanup, default-off recognition and transcript matching.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@lexion/contracts": "1.0.0-rc.3"
+  }
+}
